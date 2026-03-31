@@ -1,6 +1,6 @@
 # nano-claude-code
 
-An AI coding agent compressed from `1,903` files and `513,083` lines down to `13` files and about `4.2k` lines. Lightweight, hackable, and built to be fully understood and customized.
+A lightweight implementation of Claude Code compressed from `1,903` files and `513,083` lines down to `13` files and about `4.2k` lines. Lightweight, hackable, and built to be fully understood and customized.
 
 `nano-claude-code` keeps the useful parts of a Claude Code style harness:
 
