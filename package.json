@@ -1,0 +1,17 @@
+{
+  "name": "nano-claude-code",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A tiny coding agent with web search, web fetch, and core coding tools.",
+  "bin": {
+    "nano-claude-code": "./src/cli.js"
+  },
+  "scripts": {
+    "chat": "node ./src/cli.js",
+    "check": "node --check ./src/cli.js && node --check ./src/agent.js && node --check ./src/anthropic.js && node --check ./src/config.js && node --check ./src/mcp.js && node --check ./src/nano.js && node --check ./src/skills.js && node --check ./src/tools.js && node --check ./src/transcript.js && node --check ./src/ui.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

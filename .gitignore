@@ -1,0 +1,4 @@
+.env
+.nano-claude-code/
+.nanoclaudecode/
+node_modules/
