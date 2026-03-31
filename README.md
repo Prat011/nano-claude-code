@@ -1,6 +1,8 @@
 # nano-claude-code
 
-A lightweight implementation of Claude Code compressed from `1,903` files and `513,083` lines down to `13` files and about `4.2k` lines. Lightweight, hackable, and built to be fully understood and customized.
+Claude Code leaked today: `1,903` files, `513,083` lines. I compressed the whole thing down to `13` files and about `4.2k` lines, and it actually works. Lightweight, hackable, and built to be fully understood.
+
+That makes `nano-claude-code` roughly `146x` smaller by file count and `119x` smaller by line count than the leaked codebase snapshot.
 
 `nano-claude-code` keeps the useful parts of a Claude Code style harness:
 
